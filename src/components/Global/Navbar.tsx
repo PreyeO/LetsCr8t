@@ -31,7 +31,7 @@ const Navbar = React.memo(() => {
       {/* Header */}
       <div className="flex justify-between items-center h-[70px] lg:h-[100px] px-[24px] xl:px-[80px] lg:px-[40px] border-b border-cr8tLightBlack border-opacity-[0.1] font-grotesk text-base font-medium text-Cr8tGray">
         {/* Left Section - Navigation Links (Desktop) */}
-        <div className="hidden lg:flex items-center gap-[20px]">
+        <div className="hidden lg:flex lg:flex-1 items-center gap-[20px]">
           {links.map((link) => (
             <Link
               key={link.name}
@@ -53,7 +53,7 @@ const Navbar = React.memo(() => {
         </div>
 
         {/* Center Section - Logo */}
-        <div className="lg:flex justify-center flex-1">
+        <div className="lg:flex justify-center flex-1 lg:flex-none">
           <Link href="/" prefetch={true}>
             <Image
               src={LOGO}
@@ -67,25 +67,7 @@ const Navbar = React.memo(() => {
         </div>
 
         {/* Right Section - Social Media Icons and Contact Button (Desktop) */}
-        <div className="hidden lg:flex gap-[30px] items-center">
-          {linksTwo.map((link) => (
-            <Link
-              key={link.name}
-              href={link.url}
-              prefetch={true}
-              className={`relative uppercase font-medium text-[#202526] text-center ${
-                currentPath === link.url
-                  ? "text-[#202526]"
-                  : "text-[#ADADAD] hover:text-[#202526] hover:before:w-full"
-              } before:content-[''] before:absolute before:w-0 before:h-[1.5px] before:bottom-0 before:left-0 before:bg-[#FF5A12] before:transition-all before:duration-300 before:ease-in-out ${
-                currentPath === link.url
-                  ? "before:w-full"
-                  : "hover:before:w-full"
-              }`}
-            >
-              {link.name}
-            </Link>
-          ))}
+        <div className="hidden lg:flex lg:flex-1 justify-end items-center">
           <a
             href="https://calendly.com/preyeomusuku"
             target="_blank"
@@ -137,23 +119,6 @@ const Navbar = React.memo(() => {
 
           {/* Social Media Icons */}
           <div className="flex flex-col items-center mt-4 lg:hidden gap-[40px]">
-            {linksTwo.map((link) => (
-              <button
-                key={link.name}
-                onClick={() => handleNavigation(link.url)}
-                className={`relative uppercase font-medium text-center ${
-                  currentPath === link.url
-                    ? "text-[#202526]"
-                    : "text-[#ADADAD] hover:text-[#202526] hover:before:w-full"
-                } before:content-[''] before:absolute before:w-0 before:h-[1.5px] before:bottom-0 before:left-0 before:bg-[#FF5A12] before:transition-all before:duration-300 before:ease-in-out ${
-                  currentPath === link.url
-                    ? "before:w-full"
-                    : "hover:before:w-full"
-                }`}
-              >
-                {link.name}
-              </button>
-            ))}
             <Link href="/contact" prefetch={true}>
               <AnimatedButton className="w-[157px] h-[56px]">
                 Book A Free Call
@@ -178,4 +143,3 @@ const links = [
   { name: "Services", url: "/services" },
   { name: "About", url: "/about" },
 ];
-const linksTwo = [{ name: "Blog", url: "/blog" }];

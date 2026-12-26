@@ -57,8 +57,8 @@ function Footer() {
           <Copyright size={24} color="#ADADAD" className="hidden md:block" />
           <Copyright size={18} color="#ADADAD" className="block md:hidden" />
           <p className="md:text-base text-xs text-cr8tLightBlack font-light">
-            2024 <span className="font-semibold">LetsCr8T.</span> All Rights
-            Reserved.
+            <span suppressHydrationWarning>{new Date().getFullYear()}</span>{" "}
+            <span className="font-semibold">LetsCr8T.</span> All Rights Reserved.
           </p>
         </div>
       </footer>

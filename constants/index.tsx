@@ -1,22 +1,28 @@
 // REVIEWS
 export const REVIEWS = [
   {
-    name: "Harold Uku",
-    position: "Founding Partner H.O.D Legal",
-    text: "Letscr8T exceeded our expectations with a sleek, user-friendly website that perfectly captured our vision. Highly recommended",
-    image: "/harol.jpeg",
-  },
-  {
     name: "Jonathan Deji Martins",
     position: "CTO Party Bank",
     text: "Let’scr8t transformed my vision into a sleek, scalable web app perfectly designed and flawlessly functional. I highly recommend them.",
     image: "/dej.jpeg",
   },
   {
+    name: "Dr. Egbulefu Promise Chibueze",
+    position: "CEO Copeel Global",
+    text: "Working with LetsCr8T felt like having an extension of our own team. They understood our vision, and delivered a website that truly represents who we are.",
+    image: "/promise.jpeg",
+  },
+  {
     name: "Ebiere Adegbesan",
     position: "CEO Tredek Vine",
     text: "LetsCr8T really understood what I needed and created a beautiful, easy-to-use website for my business. More customer engagement since launching.",
     image: "/Ebi.jpeg",
+  },
+  {
+    name: "Harold Uku",
+    position: "Founding Partner H.O.D Legal",
+    text: "Letscr8T exceeded our expectations with a sleek, user-friendly website that perfectly captured our vision. Highly recommended",
+    image: "/harol.jpeg",
   },
   {
     name: "Williams Joseph",
@@ -29,12 +35,6 @@ export const REVIEWS = [
     position: "Personal Brand Strategist",
     text: "As a brand strategist, my portfolio is my business card. LetsCr8T brought my vision to life with a visually stunning and incredibly functional portfolio",
     image: "/daniel.jpeg",
-  },
-  {
-    name: "Dr. Egbulefu Promise Chibueze",
-    position: "CEO Copeel Global",
-    text: "Working with LetsCr8T felt like having an extension of our own team. They understood our vision, and delivered a website that truly represents who we are.",
-    image: "/promise.jpeg",
   },
 ];
 
@@ -63,12 +63,6 @@ export const FAQS = [
     question: "How much does it cost to build a product?",
     answer:
       "Cost depends on the features, the platforms you need and any integrations. Once we’ve talked through your idea and agreed what to build first, we’ll give you a clear quote.",
-  },
-  {
-    id: "5",
-    question: "How do we select small businesses for the charity initiative?",
-    answer:
-      "We choose businesses needing online support, focusing on growth potential. Apply via the charity section to be considered",
   },
 ];
 
@@ -216,10 +210,10 @@ export const teamMembers = [
 
 export const worksData = [
   {
-    image: "/UseDashly.png",
-    project: "AutoDashly - Management software that replaces spreadsheets for schools.",
-    link: "https://www.autodashly.com/school/auth/signup",
-    mobile: "/UseDashly.png",
+    image: "/schoolos.png",
+    project: "SchoolOS - School management software for Nigerian schools, with results, fees, attendance and parent access in one place.",
+    link: "https://www.myschoolos.io/",
+    mobile: "/schoolos.png",
   },
   {
     image: "/partybank.png",
@@ -228,10 +222,10 @@ export const worksData = [
     mobile: "/partybank.png",
   },
   {
-    image: "/xhibit.png",
-    project: "XHIBIT - A job platform connecting professionals to the right opportunities.",
-    link: "https://xhibit-staging.vercel.app/",
-    mobile: "/xhibit.png",
+    image: "/goshn.png",
+    project: "Goshn - A marketplace platform that gives churches their own online store for members’ businesses, with payments and delivery handled.",
+    link: "https://goshn.com/",
+    mobile: "/goshn.png",
   },
   {
     image: "/serenabraide.png",
@@ -373,41 +367,39 @@ export const recentPostData = [
 export const clientChallengeData = [
   {
     icon: "/crown.svg",
-    title: "Captivating Designs",
+    title: "Designed Around Your Users",
     content:
-      "We create visually stunning, user-friendly designs that leave a lasting impression on your audience.",
+      "We design clear, easy-to-use screens, so people know what to do from the first tap.",
   },
-
   {
     icon: "/crown.svg",
-    title: "Copy That Connects",
+    title: "The Right Features First",
     content:
-      "Your message matters. We create clear, engaging copy that speaks to your audience and inspires action",
+      "We help you choose what to build first, so you launch sooner and learn from real users.",
   },
   {
     icon: "/crown.svg",
     title: "Built for Mobile and Speed",
     content:
-      "With over 50% of web traffic on mobile, we ensure your site is fast, responsive, and performs seamlessly everywhere.",
+      "Your product loads quickly and works smoothly on phones, tablets and computers.",
   },
   {
     icon: "/crown.svg",
-    title: "Strong Calls-to-Action (CTAs)",
+    title: "Progress You Can See",
     content:
-      "We design bold, effective CTAs that guide visitors effortlessly from curiosity to conversion.",
-  },
-
-  {
-    icon: "/crown.svg",
-    title: "Future-Proof Development",
-    content:
-      "Scalable, secure, and built to grow with your business, your website will be ready for what’s next.",
+      "You see working versions as we build, so you can give feedback early.",
   },
   {
     icon: "/crown.svg",
-    title: "Support You Can Count On",
+    title: "Ready to Grow",
     content:
-      "We’re here to help—before, during, and after your launch. Think of us as your long-term partner.",
+      "We build on secure, scalable foundations, so you can add users and features over time.",
+  },
+  {
+    icon: "/crown.svg",
+    title: "Support After Launch",
+    content:
+      "We stay to fix, improve and add to your product, with a team that already knows it.",
   },
 ];
 
@@ -436,6 +428,18 @@ export const howItWorksData = [
 ];
 
 export const LOGOS = [
+  {
+    src: "/schoolos-logo.png",
+    alt: "SchoolOS",
+    width: 120,
+    height: 34,
+  },
+  {
+    src: "/goshn-logo.png",
+    alt: "Goshn",
+    width: 110,
+    height: 35,
+  },
   {
     src: "/chess.png",
     alt: "Chess",

@@ -83,11 +83,11 @@ const FAQs: React.FC = () => {
     <section className="lg:px-[80px] md:pt-[150px] pt-[50px] px-6 relative">
       <div className="flex lg:justify-between flex-wrap lg:flex-nowrap gap-[25px] relative justify-center">
         {/* Left Section */}
-        <div className="flex flex-col lg:gap-[25px] gap-5 relative z-10">
+        <div className="flex flex-col lg:gap-[25px] gap-5 relative z-10 lg:flex-1 min-w-0">
           <h1 className="text-cr8tOrange font-urban md:text-2xl font-normal text-base">
             FAQs
           </h1>
-          <p className="font-semibold md:text-5xl lg:text-3xl text-2xl leading-9 md:leading-[62px] text-Cr8tGray pt-2 md:pt-4 lg:w-[350px] xl:w-[571px]">
+          <p className="font-semibold md:text-5xl lg:text-3xl text-2xl leading-9 md:leading-[62px] text-Cr8tGray pt-2 md:pt-4 lg:max-w-[350px] xl:max-w-[571px]">
             What would you like to know about LetsCr8T?
           </p>
 
@@ -105,13 +105,13 @@ const FAQs: React.FC = () => {
         <Accordion
           type="single"
           collapsible
-          className="lg:h-[500px] h-[530px] md:w-[641px] w-full"
+          className="lg:min-h-[500px] min-h-[530px] w-full md:w-[641px] lg:w-[450px] xl:w-[641px] lg:shrink-0"
         >
           {faqData.map((item) => (
             <AccordionItem
               value={item.id}
               key={item.id}
-              className="rounded-[15px] px-4 md:px-[30px] py-3 font-poppins bg-[#F8F8F8] md:w-full lg:w-[450px] xl:w-[641px] w-full overflow-hidden mb-5"
+              className="rounded-[15px] px-4 md:px-[30px] py-3 font-poppins bg-[#F8F8F8] w-full overflow-hidden mb-5"
             >
               <AccordionTrigger className="h-[60px] text-left md:text-lg text-base flex items-center transition-all duration-300">
                 {item.question}

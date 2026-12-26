@@ -18,13 +18,7 @@ const HomeClient = dynamic(() => import("@/components/Home/HomeClient"), {
 const HomeServices = dynamic(() => import("@/components/Home/HomeServices"), {
   ssr: false,
 });
-const Commitment = dynamic(() => import("@/components/Home/Commitment"), {
-  ssr: false,
-});
 const FAQs = dynamic(() => import("@/components/Home/FAQs"), { ssr: false });
-const BlogPost = dynamic(() => import("@/components/Home/BlogPost"), {
-  ssr: false,
-});
 
 export default function Home() {
   return (
@@ -36,9 +30,7 @@ export default function Home() {
       <Suspense fallback={<div>Loading...</div>}>
         <HomeClient />
         <HomeServices />
-        <Commitment />
         <FAQs />
-        <BlogPost />
       </Suspense>
     </Layout>
   );

@@ -9,6 +9,7 @@ import { poppins, grotesk, urban } from "@/lib/utils";
 import Script from "next/script";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://letscr8t.xyz"),
   title: "LetsCr8T | Product Design and Development Studio",
   description:
     "LetsCr8T takes your product from idea to launch. We design and build web apps, mobile apps, SaaS platforms and online stores, and support them as they grow.",
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
     url: "https://letscr8t.xyz",
     images: [
       {
-        url: "/Portfolio-hero.png",
+        url: "/og-image.png",
         width: 1200,
         height: 630,
         alt: "LetsCr8T | Product Design and Development Studio",

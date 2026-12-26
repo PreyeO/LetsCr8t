@@ -17,8 +17,8 @@ const BlogPost = () => {
             Posts
           </h2>
           <p className="md:text-lg text-base text-cr8tLightBlack font-light text-center md:leading-7 leading-6 font-poppins">
-            Discover Trends, Tips, and Stories to Make Your Website
-            Unforgettable and Drive More Customers.
+            Practical tips and ideas for building, launching and growing your
+            business online.
           </p>
         </div>
 

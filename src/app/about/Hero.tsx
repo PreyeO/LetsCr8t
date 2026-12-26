@@ -13,8 +13,8 @@ const Hero = () => {
             About Us
           </h1>
           <p className="md:text-lg text-base font-light font-poppins md:leading-[27px] leading-6 text-cr8tLightBlack">
-            We build websites and web-apps that help businesses grow. Meet the
-            team turning ideas into results.
+            We design, build and grow digital products for founders and
+            businesses. Meet the team turning ideas into products people use.
           </p>
         </div>
 

@@ -30,12 +30,6 @@ const OurStory = () => {
           </div>
           <div className="flex flex-col lg:text-lg md:leading-[27px] text-base leading-6 xl:w-[572px] lg:w-[472px]  min-w-[342px]">
             <Paragraph message="We design custom solutions that not only look great but also help businesses connect with their audience and achieve real growth" />
-            <br />
-
-            <Paragraph
-              message="We’re also passionate about giving back. Through our initiatives, we offer free web services to small businesses in need, empowering them to succeed in the digital age
-"
-            />
           </div>
         </div>
         <div className="border border-Cr8tGray hidden md:block h-[317px] border-opacity-20 lg:mr-[2%] xl:mr-0 "></div>
@@ -56,7 +50,7 @@ const OurStory = () => {
             </span>
 
             <Paragraph
-              message="To become the go-to partner for businesses seeking modern, user-focused websites and digital experiences that turn ideas into results."
+              message="To become the go-to partner for founders and businesses turning ideas into digital products people use."
               className="flex flex-col  lg:text-lg text-base lg:leading-[27px] leading-6 xl:w-[572px] lg:w-[472px] min-w-[342px]"
             />
           </div>

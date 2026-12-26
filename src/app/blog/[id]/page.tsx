@@ -68,7 +68,7 @@ const BlogDetail = () => {
               </h2>
               <p className="pt-2">{blog.conclusion}</p>
               <p className="pt-5">
-                Ready to upgrade your website?{" "}
+                Have a product in mind?{" "}
                 <span className="text-cr8tOrange font-urban">Contact us</span>{" "}
                 today to get started!
               </p>
