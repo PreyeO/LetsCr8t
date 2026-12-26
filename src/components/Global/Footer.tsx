@@ -30,8 +30,8 @@ function Footer() {
         <div className="flex md:gap-[100px] gap-[30px] text-base font-light font-poppins text-cr8tLightBlack items-center flex-wrap lg:flex-nowrap">
           {/* About Section */}
           <p className="leading-[29px] md:leading-7 md:w-[418px] w-[315px] md:pt-5 pt-[15px]">
-            At LetsCr8T, we design modern websites and web apps that help
-            startups and small businesses turn visitors into customers.
+            LetsCr8T designs, builds and grows digital products for founders and
+            businesses.
           </p>
 
           {/* Contact Section */}

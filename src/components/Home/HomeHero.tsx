@@ -69,30 +69,31 @@ function HomeHero() {
         <div className="flex flex-col xl:gap-[50px] gap-[25px] items-center justify-center xl:px-[123px] md:px-[80px] px-[24px]">
           <div className="lg:text-[60px] text-[32px] text-center">
             <p className="critical-lcp ">
-              Modern{" "}
+              We Turn Your Idea Into <br className="hidden lg:block" />a{" "}
               <span className="text-[#FF5A12] font-normal font-urban">
-                Websites
+                PRODUCT
               </span>{" "}
-              That Turn <br className="hidden lg:block" /> Your{" "}
-              <span className="line-through decoration-[#FF5A12]">
-                Visitors
-              </span>{" "}
-              Into Customers
+              People Use
             </p>
-            <p className="text-center text-base md:text-lg font-poppins font-light leading-6 text-cr8tLightBlack pt-5">
-              Crafted to impress, Built to Convert
+            <p className="text-center text-base md:text-lg font-poppins font-light leading-6 text-cr8tLightBlack pt-5 max-w-[680px] mx-auto">
+              We research, design, build and launch web apps, mobile apps and
+              online platforms. Then we stay to help them grow.
             </p>
           </div>
 
           <div className="flex md:gap-[34px] gap-[20px] flex-wrap items-center justify-center">
-            <Link href="/contact" prefetch>
+            <a
+              href="https://calendly.com/preyeomusuku"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <AnimatedButton
                 className="w-[230px] md:h-[56px] h-[50px]"
                 withHeartbeat
               >
-                {`Let's Get You Started`}
+                Book a Free Call
               </AnimatedButton>
-            </Link>
+            </a>
             <Link href="/our-work" prefetch>
               <Button className="border border-[#FF5A12] rounded-full w-[230px] md:h-[56px] h-[50px] hover:bg-[#FF5A12] hover:text-white font-manrope font-semibold text-base">
                 See Our Work
@@ -104,8 +105,8 @@ function HomeHero() {
             <h3>SCROLL</h3>
             <MoveDown size={13} className="animate-bounce" color="#FF5A12" />
           </div>
-          <h3 className="text-[#ADADAD] font-grotesk font-medium text-base md:text-2xl lg:pt-4 xl:pt-0">
-            Trusted by Businesses Like Yours
+          <h3 className="text-[#ADADAD] font-grotesk font-medium text-base md:text-2xl text-center lg:pt-4 xl:pt-0">
+            40+ products shipped for founders and growing businesses
           </h3>
         </div>
 

@@ -29,7 +29,7 @@ function Commitment() {
             className="w-[301.52px] md:w-[363px]"
           />
           <div className="bg-white w-[240px] md:w-[271px] h-[30px] flex items-center justify-center font-poppins font-semibold text-[14px] md:text-base text-Cr8tGray rounded-[5px]">
-            12+ Websites completed in 2024
+            12+ free websites built in 2024
           </div>
         </div>
       </div>

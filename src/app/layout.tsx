@@ -9,14 +9,14 @@ import { poppins, grotesk, urban } from "@/lib/utils";
 import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: "LetsCr8T",
+  title: "LetsCr8T | Product Design and Development Studio",
   description:
-    "At LetsCr8T, we craft custom websites & digital experiences that engage your audience, elevate your brand, & drive growth — let’s get started!",
+    "LetsCr8T takes your product from idea to launch. We design and build web apps, mobile apps, SaaS platforms and online stores, and support them as they grow.",
 
   openGraph: {
-    title: "LetsCr8T",
+    title: "LetsCr8T | Product Design and Development Studio",
     description:
-      "Crafting unique digital experiences to engage audiences, elevate brands, and foster growth. Discover custom web design, development, and branding solutions with LetsCr8T.",
+      "LetsCr8T takes your product from idea to launch. We design and build web apps, mobile apps, SaaS platforms and online stores, and support them as they grow.",
     type: "website",
     url: "https://letscr8t.xyz",
     images: [
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
         url: "/Portfolio-hero.png",
         width: 1200,
         height: 630,
-        alt: "LetsCr8T - Crafting custom digital experiences",
+        alt: "LetsCr8T | Product Design and Development Studio",
       },
     ],
   },
@@ -41,12 +41,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <title>LetsCr8T</title>
       <Head>
-        <meta
-          name="description"
-          content="At LetsCr8T, we craft custom websites & digital experiences to engage your audience, elevate your brand, & drive growth."
-        />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta name="theme-color" content="#FF5A12" />
         <link

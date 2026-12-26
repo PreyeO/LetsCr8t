@@ -20,7 +20,7 @@ const HowItWorks = () => {
         </div>
 
         {/* Icons with Arrows Section */}
-        <div className="hidden xl:flex items-center gap-[67px]">
+        <div className="hidden xl:flex items-center gap-[40px]">
           {howItWorksData.map((step, index) => (
             <React.Fragment key={index}>
               <Image
@@ -35,8 +35,8 @@ const HowItWorks = () => {
                 <Image
                   src={Arrow}
                   alt="Arrow indicating flow"
-                  width={185}
-                  height={28}
+                  width={130}
+                  height={20}
                   className="object-contain"
                 />
               )}
@@ -45,11 +45,11 @@ const HowItWorks = () => {
         </div>
 
         {/* Steps Details */}
-        <div className="flex flex-wrap xl:flex-nowrap gap-[30px] xl:gap-[100px] text-center items-center md:px-[136px] px-[30px] justify-center">
+        <div className="flex flex-wrap xl:flex-nowrap gap-[30px] xl:gap-[45px] text-center items-start md:px-[136px] xl:px-0 px-[30px] justify-center">
           {howItWorksData.map((step, index) => (
             <div
               key={index}
-              className="flex flex-col items-center gap-[14px] md:gap-[15px] lg:w-[281px]"
+              className="flex flex-col items-center gap-[14px] md:gap-[15px] lg:w-[281px] xl:w-[240px]"
             >
               <Image
                 src={step.icon}

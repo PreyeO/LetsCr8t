@@ -44,25 +44,25 @@ export const FAQS = [
     id: "1",
     question: "What services does LetsCr8t offer?",
     answer:
-      "LetsCr8T builds custom websites, mobile apps, and digital solutions. Our services include web design, development, UX design, and branding to help businesses thrive online.",
+      "We take digital products from idea to launch and beyond. That covers product strategy, design, web and mobile development, and support after launch. We build SaaS platforms, mobile apps, online stores, portals and websites.",
   },
   {
     id: "2",
     question: "How can I get started with LetsCr8t?",
     answer:
-      "Getting started is simple! Schedule a free consultation to discuss your goals and how we can help.",
+      "Book a free call and tell us your idea. We’ll help you work out the best place to start, then agree the scope, the team and the timeline.",
   },
   {
     id: "3",
-    question: "How long does it take to complete a website project?",
+    question: "How long does it take to build a product?",
     answer:
-      "Timelines vary based on complexity. A standard website typically takes 4-6 weeks. We’ll provide a detailed timeline during our consultation",
+      "It depends on what you’re building. A standard website typically takes 4-6 weeks, while web apps, mobile apps and platforms depend on their features. We agree the timeline with you before we start building.",
   },
   {
     id: "4",
-    question: "How much does a custom website cost?",
+    question: "How much does it cost to build a product?",
     answer:
-      "Costs depend on factors like pages, features, and integrations. We provide a transparent quote after discussing your project needs.",
+      "Cost depends on the features, the platforms you need and any integrations. Once we’ve talked through your idea and agreed what to build first, we’ll give you a clear quote.",
   },
   {
     id: "5",
@@ -84,28 +84,15 @@ export const Services = [
         height="90"
         className="object-contain"
       >
-        <source src="/web&mobile.webm" type="video/webm" />
+        <source src="/content.webm" type="video/webm" />
         Your browser does not support the video tag.
       </video>
     ),
-    service: "Website Design & Development",
-    description: (
-      <>
-        We create responsive, conversion-focused{" "}
-        <span className="text-cr8tOrange font-medium font-urban capitalize">
-          Websites
-        </span>{" "}
-        and{" "}
-        <span className="text-cr8tOrange font-medium font-urban capitalize">
-          {" "}
-          Web-Apps
-        </span>{" "}
-        that captivate users and drive business results.
-      </>
-    ),
+    service: "Product Strategy",
+    description:
+      "We test the idea, study the market and agree what to build first.",
     width: "607px",
   },
-
   {
     icon: (
       <video
@@ -121,22 +108,9 @@ export const Services = [
         Your browser does not support the video tag.
       </video>
     ),
-
-    service: "Branding & Visual Identity",
-
-    description: (
-      <>
-        We Design logos, color schemes, and{" "}
-        <span className="text-cr8tOrange font-medium font-urban capitalize">
-          brand
-        </span>{" "}
-        assets that make your{" "}
-        <span className="text-cr8tOrange font-medium font-urban capitalize">
-          business
-        </span>{" "}
-        unforgettable.
-      </>
-    ),
+    service: "Product Design",
+    description:
+      "We design clear, easy-to-use screens you can click through before any code is written.",
     width: "488px",
   },
   {
@@ -150,30 +124,15 @@ export const Services = [
         height="90"
         className="object-contain"
       >
-        <source src="/content.webm" type="video/webm" />
+        <source src="/web&mobile.webm" type="video/webm" />
         Your browser does not support the video tag.
       </video>
     ),
-    service: "SEO & Content Strategy",
-
-    description: (
-      <>
-        We
-        <span className="text-cr8tOrange font-medium font-urban capitalize">
-          {" "}
-          optimize
-        </span>{" "}
-        your website for search engines and craft compelling{" "}
-        <span className="text-cr8tOrange font-medium font-urban capitalize">
-          {" "}
-          content{" "}
-        </span>
-        that speaks to your audience.
-      </>
-    ),
-    width: "513px",
+    service: "Web and Mobile Development",
+    description:
+      "We build SaaS platforms, mobile apps, online stores, portals and websites.",
+    width: "680px",
   },
-
   {
     icon: (
       <video
@@ -189,17 +148,9 @@ export const Services = [
         Your browser does not support the video tag.
       </video>
     ),
-    service: "Web Maintenance & Support",
-
-    description: (
-      <>
-        We Keep your website, up-to-date, and{" "}
-        <span className="text-cr8tOrange font-medium font-urban capitalize">
-          performing
-        </span>{" "}
-        at its best with our ongoing support services.
-      </>
-    ),
+    service: "Support and Growth",
+    description:
+      "We fix, improve and add features after launch, with a team that already knows your product.",
     width: "488px",
   },
 ];
@@ -461,24 +412,26 @@ export const clientChallengeData = [
 ];
 
 export const howItWorksData = [
+  // The icon file names don't match the numerals drawn in them: 3.svg shows 1, 1.svg shows 2, 2.svg shows 3.
   {
     icon: "/3.svg",
-    title: "Schedule",
-    content:
-      "Book a free consultation to discuss your vision and how we can bring it to life.",
+    title: "Talk",
+    content: "Tell us your idea on a free call.",
   },
-
   {
     icon: "/1.svg",
-    title: "Create",
-    content:
-      "We design and develop a solution tailored to your business needs.",
+    title: "Plan",
+    content: "We agree the scope, the team and the timeline.",
   },
   {
     icon: "/2.svg",
-    title: "Launch",
-    content:
-      "Bring your vision to life, share it with the world, and start growing your business.",
+    title: "Build",
+    content: "You see working progress throughout.",
+  },
+  {
+    icon: "/4.svg",
+    title: "Launch and grow",
+    content: "We go live, then keep improving it with you.",
   },
 ];
 
